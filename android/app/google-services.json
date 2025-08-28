@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57214054008",
+    "project_id": "flowtalk-f920f",
+    "storage_bucket": "flowtalk-f920f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57214054008:android:eb14f6dd100f2a351b878d",
+        "android_client_info": {
+          "package_name": "com.example.flow_talk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHq4Ga1vC_kSWPH2HNuCAeJ2JkRRuaDHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
